@@ -1,0 +1,685 @@
+
+avatar.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+A2/jianjiainner1
+  rotate: true
+  xy: 792, 95
+  size: 34, 49
+  orig: 34, 49
+  offset: 0, 0
+  index: -1
+A2/jianjiainner2
+  rotate: true
+  xy: 740, 32
+  size: 24, 33
+  orig: 24, 33
+  offset: 0, 0
+  index: -1
+A2/pifeng1
+  rotate: false
+  xy: 552, 155
+  size: 57, 78
+  orig: 57, 78
+  offset: 0, 0
+  index: -1
+A2/pifeng2
+  rotate: false
+  xy: 407, 46
+  size: 60, 63
+  orig: 60, 63
+  offset: 0, 0
+  index: -1
+A2/toushi1
+  rotate: false
+  xy: 880, 148
+  size: 52, 66
+  orig: 52, 66
+  offset: 0, 0
+  index: -1
+A2/tx7
+  rotate: true
+  xy: 242, 46
+  size: 103, 54
+  orig: 103, 54
+  offset: 0, 0
+  index: -1
+A2/weapon
+  rotate: false
+  xy: 195, 419
+  size: 309, 91
+  orig: 309, 91
+  offset: 0, 0
+  index: -1
+A3/jianjiainner1
+  rotate: true
+  xy: 700, 144
+  size: 72, 92
+  orig: 72, 92
+  offset: 0, 0
+  index: -1
+A3/jianjiainner3
+  rotate: true
+  xy: 689, 118
+  size: 24, 60
+  orig: 24, 60
+  offset: 0, 0
+  index: -1
+A3/pifeng1
+  rotate: false
+  xy: 427, 163
+  size: 123, 70
+  orig: 123, 70
+  offset: 0, 0
+  index: -1
+A3/pifeng2
+  rotate: true
+  xy: 175, 33
+  size: 113, 65
+  orig: 113, 65
+  offset: 0, 0
+  index: -1
+A3/pifeng3
+  rotate: true
+  xy: 250, 2
+  size: 41, 68
+  orig: 41, 68
+  offset: 0, 0
+  index: -1
+A3/toushi1
+  rotate: false
+  xy: 961, 286
+  size: 61, 131
+  orig: 61, 131
+  offset: 0, 0
+  index: -1
+A3/tx1
+  rotate: false
+  xy: 811, 216
+  size: 98, 51
+  orig: 98, 51
+  offset: 0, 0
+  index: -1
+A3/tx10
+  rotate: false
+  xy: 926, 59
+  size: 29, 23
+  orig: 29, 23
+  offset: 0, 0
+  index: -1
+A3/tx12
+  rotate: false
+  xy: 689, 58
+  size: 44, 26
+  orig: 44, 26
+  offset: 0, 0
+  index: -1
+A3/tx13
+  rotate: false
+  xy: 425, 7
+  size: 36, 37
+  orig: 36, 37
+  offset: 0, 0
+  index: -1
+A3/tx15
+  rotate: false
+  xy: 817, 419
+  size: 161, 91
+  orig: 161, 91
+  offset: 0, 0
+  index: -1
+A3/tx3
+  rotate: true
+  xy: 396, 2
+  size: 41, 27
+  orig: 41, 27
+  offset: 0, 0
+  index: -1
+A3/tx4
+  rotate: false
+  xy: 735, 58
+  size: 33, 26
+  orig: 33, 26
+  offset: 0, 0
+  index: -1
+A3/tx7
+  rotate: true
+  xy: 880, 270
+  size: 147, 79
+  orig: 147, 79
+  offset: 0, 0
+  index: -1
+A3/tx8
+  rotate: true
+  xy: 974, 127
+  size: 34, 48
+  orig: 34, 48
+  offset: 0, 0
+  index: -1
+A3/weapon
+  rotate: false
+  xy: 195, 326
+  size: 309, 91
+  orig: 309, 91
+  offset: 0, 0
+  index: -1
+A4/Shadow
+  rotate: false
+  xy: 588, 44
+  size: 74, 25
+  orig: 74, 25
+  offset: 0, 0
+  index: -1
+A4/arminnerdown
+  rotate: false
+  xy: 775, 26
+  size: 29, 30
+  orig: 29, 30
+  offset: 0, 0
+  index: -1
+A4/arminnerdown2
+  rotate: true
+  xy: 867, 61
+  size: 25, 30
+  orig: 25, 30
+  offset: 0, 0
+  index: -1
+A4/arminnerup
+  rotate: true
+  xy: 934, 111
+  size: 34, 38
+  orig: 34, 38
+  offset: 0, 0
+  index: -1
+A4/armoutdown
+  rotate: true
+  xy: 835, 2
+  size: 29, 27
+  orig: 29, 27
+  offset: 0, 0
+  index: -1
+A4/armoutdown2
+  rotate: false
+  xy: 665, 97
+  size: 22, 36
+  orig: 22, 36
+  offset: 0, 0
+  index: -1
+A4/armoutup
+  rotate: true
+  xy: 843, 95
+  size: 34, 28
+  orig: 34, 28
+  offset: 0, 0
+  index: -1
+A4/body
+  rotate: true
+  xy: 794, 150
+  size: 64, 84
+  orig: 64, 84
+  offset: 0, 0
+  index: -1
+A4/eyebrow
+  rotate: false
+  xy: 794, 131
+  size: 77, 17
+  orig: 77, 17
+  offset: 0, 0
+  index: -1
+A4/eyehard
+  rotate: false
+  xy: 611, 135
+  size: 76, 21
+  orig: 76, 21
+  offset: 0, 0
+  index: -1
+A4/eyehard1
+  rotate: false
+  xy: 573, 21
+  size: 76, 21
+  orig: 76, 21
+  offset: 0, 0
+  index: -1
+A4/eyehard2
+  rotate: false
+  xy: 2, 2
+  size: 74, 16
+  orig: 74, 16
+  offset: 0, 0
+  index: -1
+A4/eyehard3
+  rotate: false
+  xy: 78, 8
+  size: 75, 10
+  orig: 75, 10
+  offset: 0, 0
+  index: -1
+A4/eyehardA
+  rotate: false
+  xy: 302, 133
+  size: 100, 26
+  orig: 100, 26
+  offset: 0, 0
+  index: -1
+A4/eyesffuer
+  rotate: false
+  xy: 175, 2
+  size: 73, 29
+  orig: 73, 29
+  offset: 0, 0
+  index: -1
+A4/eyeyun
+  rotate: false
+  xy: 590, 104
+  size: 73, 29
+  orig: 73, 29
+  offset: 0, 0
+  index: -1
+A4/hair1
+  rotate: true
+  xy: 770, 58
+  size: 33, 30
+  orig: 33, 30
+  offset: 0, 0
+  index: -1
+A4/hair10
+  rotate: false
+  xy: 298, 57
+  size: 74, 74
+  orig: 74, 74
+  offset: 0, 0
+  index: -1
+A4/hair2
+  rotate: true
+  xy: 588, 71
+  size: 31, 69
+  orig: 31, 69
+  offset: 0, 0
+  index: -1
+A4/hair3
+  rotate: true
+  xy: 521, 59
+  size: 45, 65
+  orig: 45, 65
+  offset: 0, 0
+  index: -1
+A4/hair4
+  rotate: true
+  xy: 873, 88
+  size: 29, 51
+  orig: 29, 51
+  offset: 0, 0
+  index: -1
+A4/hair5
+  rotate: true
+  xy: 703, 218
+  size: 49, 106
+  orig: 49, 106
+  offset: 0, 0
+  index: -1
+A4/hair7
+  rotate: true
+  xy: 873, 119
+  size: 27, 59
+  orig: 27, 59
+  offset: 0, 0
+  index: -1
+A4/hair8
+  rotate: true
+  xy: 351, 240
+  size: 84, 127
+  orig: 84, 127
+  offset: 0, 0
+  index: -1
+A4/handinner
+  rotate: false
+  xy: 899, 60
+  size: 25, 26
+  orig: 25, 26
+  offset: 0, 0
+  index: -1
+A4/handinner2
+  rotate: true
+  xy: 806, 2
+  size: 24, 25
+  orig: 24, 25
+  offset: 0, 0
+  index: -1
+A4/handout1
+  rotate: false
+  xy: 864, 33
+  size: 27, 26
+  orig: 27, 26
+  offset: 0, 0
+  index: -1
+A4/handout2
+  rotate: false
+  xy: 835, 33
+  size: 27, 30
+  orig: 27, 30
+  offset: 0, 0
+  index: -1
+A4/head
+  rotate: false
+  xy: 717, 269
+  size: 161, 148
+  orig: 161, 148
+  offset: 0, 0
+  index: -1
+A4/head1
+  rotate: false
+  xy: 2, 291
+  size: 191, 219
+  orig: 191, 219
+  offset: 0, 0
+  index: -1
+A4/head2
+  rotate: false
+  xy: 190, 151
+  size: 110, 106
+  orig: 110, 106
+  offset: 0, 0
+  index: -1
+A4/jianjiainner1
+  rotate: true
+  xy: 302, 161
+  size: 77, 123
+  orig: 77, 123
+  offset: 0, 0
+  index: -1
+A4/jianjiainner2
+  rotate: false
+  xy: 664, 45
+  size: 23, 50
+  orig: 23, 50
+  offset: 0, 0
+  index: -1
+A4/jianjiainner3
+  rotate: false
+  xy: 374, 45
+  size: 31, 86
+  orig: 31, 86
+  offset: 0, 0
+  index: -1
+A4/jianjiainner4
+  rotate: true
+  xy: 522, 106
+  size: 47, 66
+  orig: 47, 66
+  offset: 0, 0
+  index: -1
+A4/jianjiaout1
+  rotate: false
+  xy: 521, 2
+  size: 50, 55
+  orig: 50, 55
+  offset: 0, 0
+  index: -1
+A4/jianjiaout2
+  rotate: false
+  xy: 864, 4
+  size: 26, 27
+  orig: 26, 27
+  offset: 0, 0
+  index: -1
+A4/jianjiaout3
+  rotate: false
+  xy: 980, 454
+  size: 42, 56
+  orig: 42, 56
+  offset: 0, 0
+  index: -1
+A4/leginnerdown
+  rotate: true
+  xy: 911, 230
+  size: 38, 48
+  orig: 38, 48
+  offset: 0, 0
+  index: -1
+A4/leginnerup
+  rotate: true
+  xy: 463, 12
+  size: 31, 54
+  orig: 31, 54
+  offset: 0, 0
+  index: -1
+A4/legoutdown
+  rotate: false
+  xy: 751, 93
+  size: 39, 49
+  orig: 39, 49
+  offset: 0, 0
+  index: -1
+A4/legoutup
+  rotate: true
+  xy: 974, 91
+  size: 34, 48
+  orig: 34, 48
+  offset: 0, 0
+  index: -1
+A4/mouth01
+  rotate: true
+  xy: 155, 2
+  size: 16, 7
+  orig: 16, 7
+  offset: 0, 0
+  index: -1
+A4/mouth02
+  rotate: false
+  xy: 522, 155
+  size: 12, 6
+  orig: 12, 6
+  offset: 0, 0
+  index: -1
+A4/mouth03
+  rotate: true
+  xy: 190, 271
+  size: 18, 3
+  orig: 18, 3
+  offset: 0, 0
+  index: -1
+A4/peijian1
+  rotate: false
+  xy: 407, 111
+  size: 7, 9
+  orig: 7, 9
+  offset: 0, 0
+  index: -1
+A4/peijian2
+  rotate: true
+  xy: 749, 86
+  size: 5, 9
+  orig: 5, 9
+  offset: 0, 0
+  index: -1
+A4/peijian3
+  rotate: true
+  xy: 78, 2
+  size: 4, 11
+  orig: 4, 11
+  offset: 0, 0
+  index: -1
+A4/pifeng1
+  rotate: true
+  xy: 611, 158
+  size: 81, 87
+  orig: 81, 87
+  offset: 0, 0
+  index: -1
+A4/pifeng2
+  rotate: false
+  xy: 607, 241
+  size: 94, 82
+  orig: 94, 82
+  offset: 0, 0
+  index: -1
+A4/pifeng3
+  rotate: false
+  xy: 506, 325
+  size: 209, 92
+  orig: 209, 92
+  offset: 0, 0
+  index: -1
+A4/pifeng4
+  rotate: false
+  xy: 480, 235
+  size: 125, 88
+  orig: 125, 88
+  offset: 0, 0
+  index: -1
+A4/pifeng5
+  rotate: false
+  xy: 934, 147
+  size: 38, 81
+  orig: 38, 81
+  offset: 0, 0
+  index: -1
+A4/toushi1
+  rotate: true
+  xy: 195, 259
+  size: 65, 154
+  orig: 65, 154
+  offset: 0, 0
+  index: -1
+A4/tx1
+  rotate: false
+  xy: 427, 111
+  size: 93, 50
+  orig: 93, 50
+  offset: 0, 0
+  index: -1
+A4/tx10
+  rotate: false
+  xy: 833, 65
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+A4/tx11
+  rotate: false
+  xy: 302, 240
+  size: 25, 17
+  orig: 25, 17
+  offset: 0, 0
+  index: -1
+A4/tx12
+  rotate: false
+  xy: 806, 28
+  size: 27, 31
+  orig: 27, 31
+  offset: 0, 0
+  index: -1
+A4/tx13
+  rotate: false
+  xy: 802, 61
+  size: 29, 32
+  orig: 29, 32
+  offset: 0, 0
+  index: -1
+A4/tx15
+  rotate: false
+  xy: 2, 148
+  size: 186, 141
+  orig: 186, 141
+  offset: 0, 0
+  index: -1
+A4/tx2
+  rotate: false
+  xy: 961, 243
+  size: 61, 41
+  orig: 61, 41
+  offset: 0, 0
+  index: -1
+A4/tx3
+  rotate: true
+  xy: 974, 163
+  size: 78, 44
+  orig: 78, 44
+  offset: 0, 0
+  index: -1
+A4/tx4
+  rotate: true
+  xy: 362, 2
+  size: 41, 32
+  orig: 41, 32
+  offset: 0, 0
+  index: -1
+A4/tx5
+  rotate: false
+  xy: 980, 419
+  size: 32, 33
+  orig: 32, 33
+  offset: 0, 0
+  index: -1
+A4/tx6
+  rotate: false
+  xy: 689, 86
+  size: 58, 30
+  orig: 58, 30
+  offset: 0, 0
+  index: -1
+A4/tx7
+  rotate: false
+  xy: 2, 20
+  size: 171, 126
+  orig: 171, 126
+  offset: 0, 0
+  index: -1
+A4/tx8
+  rotate: false
+  xy: 469, 45
+  size: 50, 64
+  orig: 50, 64
+  offset: 0, 0
+  index: -1
+A4/tx9
+  rotate: false
+  xy: 926, 84
+  size: 46, 25
+  orig: 46, 25
+  offset: 0, 0
+  index: -1
+A4/weapon
+  rotate: false
+  xy: 506, 419
+  size: 309, 91
+  orig: 309, 91
+  offset: 0, 0
+  index: -1
+A4/yaodai1
+  rotate: true
+  xy: 407, 122
+  size: 37, 18
+  orig: 37, 18
+  offset: 0, 0
+  index: -1
+A4/yaodai2
+  rotate: true
+  xy: 573, 4
+  size: 15, 39
+  orig: 15, 39
+  offset: 0, 0
+  index: -1
+A4/yaodai3
+  rotate: false
+  xy: 689, 36
+  size: 49, 20
+  orig: 49, 20
+  offset: 0, 0
+  index: -1
+A4/yaojia1
+  rotate: false
+  xy: 320, 4
+  size: 40, 51
+  orig: 40, 51
+  offset: 0, 0
+  index: -1
+A4/yaojia2
+  rotate: true
+  xy: 974, 64
+  size: 25, 45
+  orig: 25, 45
+  offset: 0, 0
+  index: -1
