@@ -1,0 +1,622 @@
+
+avatar.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+A2/arminnerdown
+  rotate: false
+  xy: 391, 174
+  size: 28, 34
+  orig: 28, 34
+  offset: 0, 0
+  index: -1
+A2/arminnerdown1
+  rotate: true
+  xy: 478, 226
+  size: 28, 32
+  orig: 28, 32
+  offset: 0, 0
+  index: -1
+A2/arminnerup
+  rotate: false
+  xy: 404, 219
+  size: 31, 39
+  orig: 31, 39
+  offset: 0, 0
+  index: -1
+A2/arminnerup1
+  rotate: true
+  xy: 94, 164
+  size: 33, 38
+  orig: 33, 38
+  offset: 0, 0
+  index: -1
+A2/armoutdown
+  rotate: true
+  xy: 390, 136
+  size: 36, 28
+  orig: 36, 28
+  offset: 0, 0
+  index: -1
+A2/armoutdown1
+  rotate: false
+  xy: 387, 101
+  size: 27, 33
+  orig: 27, 33
+  offset: 0, 0
+  index: -1
+A2/armoutdown2
+  rotate: true
+  xy: 421, 178
+  size: 39, 27
+  orig: 39, 27
+  offset: 0, 0
+  index: -1
+A2/armoutup
+  rotate: false
+  xy: 94, 84
+  size: 32, 41
+  orig: 32, 41
+  offset: 0, 0
+  index: -1
+A2/armoutup1
+  rotate: true
+  xy: 437, 223
+  size: 31, 39
+  orig: 31, 39
+  offset: 0, 0
+  index: -1
+A2/body
+  rotate: false
+  xy: 450, 296
+  size: 53, 75
+  orig: 53, 75
+  offset: 0, 0
+  index: -1
+A2/dang
+  rotate: true
+  xy: 341, 22
+  size: 42, 29
+  orig: 42, 29
+  offset: 0, 0
+  index: -1
+A2/handinner
+  rotate: true
+  xy: 479, 166
+  size: 22, 25
+  orig: 22, 25
+  offset: 0, 0
+  index: -1
+A2/handinner1
+  rotate: false
+  xy: 416, 112
+  size: 22, 22
+  orig: 22, 22
+  offset: 0, 0
+  index: -1
+A2/handout
+  rotate: false
+  xy: 450, 158
+  size: 22, 22
+  orig: 22, 22
+  offset: 0, 0
+  index: -1
+A2/handout1
+  rotate: false
+  xy: 28, 2
+  size: 22, 21
+  orig: 22, 21
+  offset: 0, 0
+  index: -1
+A2/leginnerdown
+  rotate: false
+  xy: 277, 83
+  size: 30, 50
+  orig: 30, 50
+  offset: 0, 0
+  index: -1
+A2/leginnerup
+  rotate: true
+  xy: 455, 474
+  size: 36, 55
+  orig: 36, 55
+  offset: 0, 0
+  index: -1
+A2/legoutdown
+  rotate: false
+  xy: 192, 2
+  size: 33, 49
+  orig: 33, 49
+  offset: 0, 0
+  index: -1
+A2/legoutup
+  rotate: true
+  xy: 450, 256
+  size: 38, 56
+  orig: 38, 56
+  offset: 0, 0
+  index: -1
+A2/weapon1
+  rotate: true
+  xy: 397, 260
+  size: 99, 51
+  orig: 99, 51
+  offset: 0, 0
+  index: -1
+A2/weapon2
+  rotate: false
+  xy: 381, 3
+  size: 13, 19
+  orig: 13, 19
+  offset: 0, 0
+  index: -1
+A2/weapon3
+  rotate: true
+  xy: 94, 127
+  size: 9, 11
+  orig: 9, 11
+  offset: 0, 0
+  index: -1
+A2/weapon4
+  rotate: true
+  xy: 186, 188
+  size: 50, 98
+  orig: 50, 98
+  offset: 0, 0
+  index: -1
+A2/weapon5
+  rotate: false
+  xy: 134, 127
+  size: 50, 98
+  orig: 50, 98
+  offset: 0, 0
+  index: -1
+A2/weapon6
+  rotate: false
+  xy: 186, 240
+  size: 57, 101
+  orig: 57, 101
+  offset: 0, 0
+  index: -1
+A2/yifu1
+  rotate: true
+  xy: 425, 373
+  size: 37, 79
+  orig: 37, 79
+  offset: 0, 0
+  index: -1
+A2/yifu2
+  rotate: false
+  xy: 162, 6
+  size: 28, 76
+  orig: 28, 76
+  offset: 0, 0
+  index: -1
+A2/yifu4
+  rotate: false
+  xy: 54, 2
+  size: 37, 80
+  orig: 37, 80
+  offset: 0, 0
+  index: -1
+A3/weapon1
+  rotate: true
+  xy: 245, 240
+  size: 101, 28
+  orig: 101, 28
+  offset: 0, 0
+  index: -1
+A3/weapon2
+  rotate: true
+  xy: 360, 6
+  size: 14, 19
+  orig: 14, 19
+  offset: 0, 0
+  index: -1
+A3/weapon3
+  rotate: false
+  xy: 321, 3
+  size: 25, 17
+  orig: 25, 17
+  offset: 0, 0
+  index: -1
+A3/weapon4
+  rotate: false
+  xy: 28, 25
+  size: 24, 111
+  orig: 24, 111
+  offset: 0, 0
+  index: -1
+A3/weapon5
+  rotate: true
+  xy: 332, 446
+  size: 24, 111
+  orig: 24, 111
+  offset: 0, 0
+  index: -1
+A3/weapon6
+  rotate: true
+  xy: 342, 472
+  size: 38, 111
+  orig: 38, 111
+  offset: 0, 0
+  index: -1
+A4/Shadow
+  rotate: false
+  xy: 328, 210
+  size: 74, 25
+  orig: 74, 25
+  offset: 0, 0
+  index: -1
+A4/arminnerdown
+  rotate: false
+  xy: 372, 24
+  size: 25, 40
+  orig: 25, 40
+  offset: 0, 0
+  index: -1
+A4/arminnerdown1
+  rotate: false
+  xy: 479, 190
+  size: 28, 34
+  orig: 28, 34
+  offset: 0, 0
+  index: -1
+A4/arminnerup
+  rotate: true
+  xy: 286, 218
+  size: 30, 40
+  orig: 30, 40
+  offset: 0, 0
+  index: -1
+A4/arminnerup1
+  rotate: true
+  xy: 269, 52
+  size: 29, 37
+  orig: 29, 37
+  offset: 0, 0
+  index: -1
+A4/armoutdown
+  rotate: true
+  xy: 399, 30
+  size: 34, 25
+  orig: 34, 25
+  offset: 0, 0
+  index: -1
+A4/armoutdown1
+  rotate: false
+  xy: 387, 66
+  size: 26, 33
+  orig: 26, 33
+  offset: 0, 0
+  index: -1
+A4/armoutdown2
+  rotate: true
+  xy: 450, 182
+  size: 39, 27
+  orig: 39, 27
+  offset: 0, 0
+  index: -1
+A4/armoutdown3
+  rotate: true
+  xy: 426, 30
+  size: 34, 25
+  orig: 34, 25
+  offset: 0, 0
+  index: -1
+A4/armoutup
+  rotate: false
+  xy: 45, 138
+  size: 33, 39
+  orig: 33, 39
+  offset: 0, 0
+  index: -1
+A4/armoutup1
+  rotate: false
+  xy: 308, 22
+  size: 31, 42
+  orig: 31, 42
+  offset: 0, 0
+  index: -1
+A4/body
+  rotate: false
+  xy: 328, 274
+  size: 67, 85
+  orig: 67, 85
+  offset: 0, 0
+  index: -1
+A4/body1
+  rotate: false
+  xy: 251, 357
+  size: 69, 86
+  orig: 69, 86
+  offset: 0, 0
+  index: -1
+A4/daizi1
+  rotate: false
+  xy: 399, 2
+  size: 34, 26
+  orig: 34, 26
+  offset: 0, 0
+  index: -1
+A4/daizi2
+  rotate: false
+  xy: 415, 66
+  size: 25, 33
+  orig: 25, 33
+  offset: 0, 0
+  index: -1
+A4/daizi3
+  rotate: true
+  xy: 262, 2
+  size: 15, 34
+  orig: 15, 34
+  offset: 0, 0
+  index: -1
+A4/dang
+  rotate: false
+  xy: 262, 19
+  size: 44, 31
+  orig: 44, 31
+  offset: 0, 0
+  index: -1
+A4/eyebrow
+  rotate: false
+  xy: 309, 79
+  size: 72, 16
+  orig: 72, 16
+  offset: 0, 0
+  index: -1
+A4/eyehard
+  rotate: false
+  xy: 192, 53
+  size: 75, 29
+  orig: 75, 29
+  offset: 0, 0
+  index: -1
+A4/eyehard01
+  rotate: true
+  xy: 289, 141
+  size: 75, 29
+  orig: 75, 29
+  offset: 0, 0
+  index: -1
+A4/eyehard02
+  rotate: false
+  xy: 309, 115
+  size: 74, 23
+  orig: 74, 23
+  offset: 0, 0
+  index: -1
+A4/eyehard03
+  rotate: false
+  xy: 308, 66
+  size: 73, 11
+  orig: 73, 11
+  offset: 0, 0
+  index: -1
+A4/eyesffuer
+  rotate: false
+  xy: 320, 140
+  size: 68, 33
+  orig: 68, 33
+  offset: 0, 0
+  index: -1
+A4/eyeyun
+  rotate: false
+  xy: 320, 175
+  size: 69, 33
+  orig: 69, 33
+  offset: 0, 0
+  index: -1
+A4/hair1
+  rotate: false
+  xy: 134, 227
+  size: 50, 114
+  orig: 50, 114
+  offset: 0, 0
+  index: -1
+A4/hair2
+  rotate: true
+  xy: 186, 84
+  size: 49, 89
+  orig: 49, 89
+  offset: 0, 0
+  index: -1
+A4/hair3
+  rotate: false
+  xy: 93, 3
+  size: 36, 79
+  orig: 36, 79
+  offset: 0, 0
+  index: -1
+A4/hair4
+  rotate: false
+  xy: 131, 5
+  size: 29, 77
+  orig: 29, 77
+  offset: 0, 0
+  index: -1
+A4/hair5
+  rotate: false
+  xy: 445, 412
+  size: 65, 58
+  orig: 65, 58
+  offset: 0, 0
+  index: -1
+A4/hair6
+  rotate: true
+  xy: 139, 343
+  size: 100, 110
+  orig: 100, 110
+  offset: 0, 0
+  index: -1
+A4/handinner
+  rotate: false
+  xy: 108, 137
+  size: 24, 25
+  orig: 24, 25
+  offset: 0, 0
+  index: -1
+A4/handinner1
+  rotate: false
+  xy: 421, 154
+  size: 22, 22
+  orig: 22, 22
+  offset: 0, 0
+  index: -1
+A4/handout
+  rotate: false
+  xy: 435, 2
+  size: 28, 26
+  orig: 28, 26
+  offset: 0, 0
+  index: -1
+A4/handout1
+  rotate: true
+  xy: 80, 138
+  size: 24, 26
+  orig: 24, 26
+  offset: 0, 0
+  index: -1
+A4/head
+  rotate: false
+  xy: 2, 371
+  size: 135, 139
+  orig: 135, 139
+  offset: 0, 0
+  index: -1
+A4/leginnerdown
+  rotate: false
+  xy: 227, 2
+  size: 33, 49
+  orig: 33, 49
+  offset: 0, 0
+  index: -1
+A4/leginnerup
+  rotate: false
+  xy: 54, 84
+  size: 38, 52
+  orig: 38, 52
+  offset: 0, 0
+  index: -1
+A4/legoutdown
+  rotate: true
+  xy: 128, 92
+  size: 33, 50
+  orig: 33, 50
+  offset: 0, 0
+  index: -1
+A4/legoutup
+  rotate: false
+  xy: 328, 237
+  size: 64, 35
+  orig: 64, 35
+  offset: 0, 0
+  index: -1
+A4/mouth01
+  rotate: false
+  xy: 425, 361
+  size: 23, 10
+  orig: 23, 10
+  offset: 0, 0
+  index: -1
+A4/mouth02
+  rotate: false
+  xy: 251, 344
+  size: 16, 11
+  orig: 16, 11
+  offset: 0, 0
+  index: -1
+A4/mouth03
+  rotate: true
+  xy: 348, 2
+  size: 18, 10
+  orig: 18, 10
+  offset: 0, 0
+  index: -1
+A4/tx1
+  rotate: false
+  xy: 89, 199
+  size: 43, 170
+  orig: 43, 170
+  offset: 0, 0
+  index: -1
+A4/tx2
+  rotate: true
+  xy: 2, 10
+  size: 126, 24
+  orig: 126, 24
+  offset: 0, 0
+  index: -1
+A4/tx3
+  rotate: false
+  xy: 45, 179
+  size: 42, 190
+  orig: 42, 190
+  offset: 0, 0
+  index: -1
+A4/tx4
+  rotate: false
+  xy: 139, 475
+  size: 201, 35
+  orig: 201, 35
+  offset: 0, 0
+  index: -1
+A4/tx5
+  rotate: false
+  xy: 139, 445
+  size: 191, 28
+  orig: 191, 28
+  offset: 0, 0
+  index: -1
+A4/tx6
+  rotate: false
+  xy: 309, 97
+  size: 76, 16
+  orig: 76, 16
+  offset: 0, 0
+  index: -1
+A4/tx7
+  rotate: true
+  xy: 2, 138
+  size: 231, 41
+  orig: 231, 41
+  offset: 0, 0
+  index: -1
+A4/weapon1
+  rotate: false
+  xy: 332, 414
+  size: 106, 30
+  orig: 106, 30
+  offset: 0, 0
+  index: -1
+A4/weapon2
+  rotate: true
+  xy: 298, 2
+  size: 15, 21
+  orig: 15, 21
+  offset: 0, 0
+  index: -1
+A4/weapon4
+  rotate: true
+  xy: 322, 361
+  size: 51, 101
+  orig: 51, 101
+  offset: 0, 0
+  index: -1
+A4/weapon5
+  rotate: true
+  xy: 186, 135
+  size: 51, 101
+  orig: 51, 101
+  offset: 0, 0
+  index: -1
+A4/weapon6
+  rotate: false
+  xy: 275, 250
+  size: 51, 105
+  orig: 51, 105
+  offset: 0, 0
+  index: -1
