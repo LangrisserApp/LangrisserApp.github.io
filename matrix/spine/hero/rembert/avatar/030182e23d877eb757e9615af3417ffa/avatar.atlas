@@ -1,0 +1,468 @@
+
+avatar.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+A2/jianjiainner1
+  rotate: true
+  xy: 118, 51
+  size: 75, 68
+  orig: 75, 68
+  offset: 0, 0
+  index: -1
+A2/jianjiainner2
+  rotate: false
+  xy: 258, 103
+  size: 54, 49
+  orig: 54, 49
+  offset: 0, 0
+  index: -1
+A2/jianjiaout1
+  rotate: false
+  xy: 564, 277
+  size: 79, 78
+  orig: 79, 78
+  offset: 0, 0
+  index: -1
+A2/jianjiaout2
+  rotate: true
+  xy: 172, 162
+  size: 60, 76
+  orig: 60, 76
+  offset: 0, 0
+  index: -1
+A2/weapon
+  rotate: false
+  xy: 152, 422
+  size: 202, 88
+  orig: 202, 88
+  offset: 0, 0
+  index: -1
+A2/yaojiainner1
+  rotate: false
+  xy: 279, 4
+  size: 18, 45
+  orig: 18, 45
+  offset: 0, 0
+  index: -1
+A2/yaojiainner2
+  rotate: false
+  xy: 232, 128
+  size: 12, 32
+  orig: 12, 32
+  offset: 0, 0
+  index: -1
+A2/yaojiaout1
+  rotate: false
+  xy: 827, 298
+  size: 30, 48
+  orig: 30, 48
+  offset: 0, 0
+  index: -1
+A2/yaojiaout2
+  rotate: true
+  xy: 731, 289
+  size: 16, 31
+  orig: 16, 31
+  offset: 0, 0
+  index: -1
+A3/jianjiainner
+  rotate: true
+  xy: 188, 51
+  size: 75, 68
+  orig: 75, 68
+  offset: 0, 0
+  index: -1
+A3/jianjiainner2
+  rotate: false
+  xy: 272, 223
+  size: 84, 120
+  orig: 84, 120
+  offset: 0, 0
+  index: -1
+A3/jianjiaout1
+  rotate: false
+  xy: 453, 336
+  size: 97, 81
+  orig: 97, 81
+  offset: 0, 0
+  index: -1
+A3/jianjiaout2
+  rotate: true
+  xy: 317, 346
+  size: 71, 134
+  orig: 71, 134
+  offset: 0, 0
+  index: -1
+A3/weapon
+  rotate: true
+  xy: 2, 128
+  size: 213, 94
+  orig: 213, 94
+  offset: 0, 0
+  index: -1
+A4/Shadow
+  rotate: false
+  xy: 783, 348
+  size: 74, 25
+  orig: 74, 25
+  offset: 0, 0
+  index: -1
+A4/arminnerdown
+  rotate: false
+  xy: 215, 6
+  size: 62, 43
+  orig: 62, 43
+  offset: 0, 0
+  index: -1
+A4/arminnerup
+  rotate: false
+  xy: 118, 2
+  size: 47, 47
+  orig: 47, 47
+  offset: 0, 0
+  index: -1
+A4/armuotdown
+  rotate: true
+  xy: 258, 51
+  size: 50, 40
+  orig: 50, 40
+  offset: 0, 0
+  index: -1
+A4/armuotup
+  rotate: true
+  xy: 731, 307
+  size: 51, 48
+  orig: 51, 48
+  offset: 0, 0
+  index: -1
+A4/body1
+  rotate: false
+  xy: 427, 228
+  size: 78, 106
+  orig: 78, 106
+  offset: 0, 0
+  index: -1
+A4/dang
+  rotate: false
+  xy: 300, 59
+  size: 39, 40
+  orig: 39, 40
+  offset: 0, 0
+  index: -1
+A4/eyebrow
+  rotate: true
+  xy: 1006, 430
+  size: 80, 12
+  orig: 80, 12
+  offset: 0, 0
+  index: -1
+A4/eyehard
+  rotate: false
+  xy: 358, 148
+  size: 63, 12
+  orig: 63, 12
+  offset: 0, 0
+  index: -1
+A4/eyehard01
+  rotate: false
+  xy: 423, 150
+  size: 63, 12
+  orig: 63, 12
+  offset: 0, 0
+  index: -1
+A4/eyehard02
+  rotate: false
+  xy: 423, 138
+  size: 62, 10
+  orig: 62, 10
+  offset: 0, 0
+  index: -1
+A4/eyehard03
+  rotate: false
+  xy: 358, 139
+  size: 63, 7
+  orig: 63, 7
+  offset: 0, 0
+  index: -1
+A4/eyesffuer
+  rotate: true
+  xy: 327, 143
+  size: 78, 29
+  orig: 78, 29
+  offset: 0, 0
+  index: -1
+A4/eyeyun
+  rotate: false
+  xy: 427, 199
+  size: 78, 27
+  orig: 78, 27
+  offset: 0, 0
+  index: -1
+A4/hair1
+  rotate: true
+  xy: 855, 379
+  size: 33, 76
+  orig: 33, 76
+  offset: 0, 0
+  index: -1
+A4/hair2
+  rotate: false
+  xy: 552, 357
+  size: 117, 68
+  orig: 117, 68
+  offset: 0, 0
+  index: -1
+A4/hair3
+  rotate: true
+  xy: 167, 2
+  size: 47, 46
+  orig: 47, 46
+  offset: 0, 0
+  index: -1
+A4/handinner1
+  rotate: false
+  xy: 507, 195
+  size: 41, 27
+  orig: 41, 27
+  offset: 0, 0
+  index: -1
+A4/handinner2
+  rotate: false
+  xy: 357, 102
+  size: 37, 35
+  orig: 37, 35
+  offset: 0, 0
+  index: -1
+A4/handinner3
+  rotate: true
+  xy: 781, 306
+  size: 40, 44
+  orig: 40, 44
+  offset: 0, 0
+  index: -1
+A4/handout
+  rotate: false
+  xy: 358, 162
+  size: 51, 60
+  orig: 51, 60
+  offset: 0, 0
+  index: -1
+A4/handout2
+  rotate: true
+  xy: 314, 101
+  size: 40, 41
+  orig: 40, 41
+  offset: 0, 0
+  index: -1
+A4/head
+  rotate: false
+  xy: 2, 343
+  size: 148, 167
+  orig: 148, 167
+  offset: 0, 0
+  index: -1
+A4/jianjiainner1
+  rotate: false
+  xy: 250, 154
+  size: 75, 67
+  orig: 75, 67
+  offset: 0, 0
+  index: -1
+A4/jianjiainner2
+  rotate: true
+  xy: 538, 427
+  size: 83, 169
+  orig: 83, 169
+  offset: 0, 0
+  index: -1
+A4/jianjiainner3
+  rotate: true
+  xy: 862, 414
+  size: 96, 142
+  orig: 96, 142
+  offset: 0, 0
+  index: -1
+A4/jianjiaout1
+  rotate: true
+  xy: 356, 419
+  size: 91, 180
+  orig: 91, 180
+  offset: 0, 0
+  index: -1
+A4/jianjiaout2
+  rotate: true
+  xy: 709, 360
+  size: 59, 72
+  orig: 59, 72
+  offset: 0, 0
+  index: -1
+A4/jianjiaout3
+  rotate: true
+  xy: 709, 421
+  size: 89, 151
+  orig: 89, 151
+  offset: 0, 0
+  index: -1
+A4/leginnerdown
+  rotate: false
+  xy: 690, 289
+  size: 39, 61
+  orig: 39, 61
+  offset: 0, 0
+  index: -1
+A4/leginnerup
+  rotate: true
+  xy: 783, 375
+  size: 44, 70
+  orig: 44, 70
+  offset: 0, 0
+  index: -1
+A4/legoutdown
+  rotate: false
+  xy: 645, 291
+  size: 43, 59
+  orig: 43, 59
+  offset: 0, 0
+  index: -1
+A4/legoutup
+  rotate: true
+  xy: 933, 371
+  size: 41, 72
+  orig: 41, 72
+  offset: 0, 0
+  index: -1
+A4/mao
+  rotate: true
+  xy: 859, 294
+  size: 41, 42
+  orig: 41, 42
+  offset: 0, 0
+  index: -1
+A4/mao1
+  rotate: false
+  xy: 507, 224
+  size: 55, 110
+  orig: 55, 110
+  offset: 0, 0
+  index: -1
+A4/mao2
+  rotate: true
+  xy: 2, 4
+  size: 122, 114
+  orig: 122, 114
+  offset: 0, 0
+  index: -1
+A4/mao3
+  rotate: false
+  xy: 358, 224
+  size: 67, 120
+  orig: 67, 120
+  offset: 0, 0
+  index: -1
+A4/mao4
+  rotate: false
+  xy: 172, 224
+  size: 98, 119
+  orig: 98, 119
+  offset: 0, 0
+  index: -1
+A4/mouth01
+  rotate: true
+  xy: 487, 164
+  size: 33, 5
+  orig: 33, 5
+  offset: 0, 0
+  index: -1
+A4/mouth02
+  rotate: false
+  xy: 645, 279
+  size: 28, 10
+  orig: 28, 10
+  offset: 0, 0
+  index: -1
+A4/mouth03
+  rotate: false
+  xy: 300, 51
+  size: 30, 6
+  orig: 30, 6
+  offset: 0, 0
+  index: -1
+A4/texiao1
+  rotate: false
+  xy: 903, 305
+  size: 21, 30
+  orig: 21, 30
+  offset: 0, 0
+  index: -1
+A4/texiao2
+  rotate: true
+  xy: 564, 212
+  size: 63, 78
+  orig: 63, 78
+  offset: 0, 0
+  index: -1
+A4/texiao3
+  rotate: false
+  xy: 98, 128
+  size: 57, 55
+  orig: 57, 55
+  offset: 0, 0
+  index: -1
+A4/weapon1
+  rotate: true
+  xy: 98, 185
+  size: 156, 72
+  orig: 156, 72
+  offset: 0, 0
+  index: -1
+A4/weapon2
+  rotate: false
+  xy: 396, 114
+  size: 24, 23
+  orig: 24, 23
+  offset: 0, 0
+  index: -1
+A4/weapon3
+  rotate: false
+  xy: 152, 345
+  size: 163, 75
+  orig: 163, 75
+  offset: 0, 0
+  index: -1
+A4/yaodai1
+  rotate: false
+  xy: 927, 339
+  size: 74, 30
+  orig: 74, 30
+  offset: 0, 0
+  index: -1
+A4/yaodai2
+  rotate: false
+  xy: 157, 128
+  size: 73, 32
+  orig: 73, 32
+  offset: 0, 0
+  index: -1
+A4/yaojiainner1
+  rotate: true
+  xy: 411, 164
+  size: 33, 74
+  orig: 33, 74
+  offset: 0, 0
+  index: -1
+A4/yaojiaout1
+  rotate: true
+  xy: 859, 337
+  size: 40, 66
+  orig: 40, 66
+  offset: 0, 0
+  index: -1
+A4/yaojiaout2
+  rotate: false
+  xy: 671, 352
+  size: 36, 73
+  orig: 36, 73
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,356 @@
+
+avatar.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Rembert_B3/jianjiainner2
+  rotate: true
+  xy: 849, 440
+  size: 70, 137
+  orig: 70, 137
+  offset: 0, 0
+  index: -1
+Rembert_B3/jianjiaout1
+  rotate: true
+  xy: 421, 135
+  size: 58, 71
+  orig: 58, 71
+  offset: 0, 0
+  index: -1
+Rembert_B3/jianjiaout3
+  rotate: true
+  xy: 705, 422
+  size: 88, 142
+  orig: 88, 142
+  offset: 0, 0
+  index: -1
+Rembert_B3/weapon
+  rotate: false
+  xy: 2, 314
+  size: 480, 89
+  orig: 480, 89
+  offset: 0, 0
+  index: -1
+Rembert_B4/Shadow
+  rotate: true
+  xy: 191, 38
+  size: 74, 25
+  orig: 74, 25
+  offset: 0, 0
+  index: -1
+Rembert_B4/arminnerdown
+  rotate: false
+  xy: 360, 53
+  size: 52, 46
+  orig: 52, 46
+  offset: 0, 0
+  index: -1
+Rembert_B4/arminnerup
+  rotate: false
+  xy: 274, 2
+  size: 48, 43
+  orig: 48, 43
+  offset: 0, 0
+  index: -1
+Rembert_B4/armoutdown
+  rotate: true
+  xy: 938, 366
+  size: 72, 58
+  orig: 72, 58
+  offset: 0, 0
+  index: -1
+Rembert_B4/armoutup
+  rotate: false
+  xy: 544, 150
+  size: 61, 60
+  orig: 61, 60
+  offset: 0, 0
+  index: -1
+Rembert_B4/body
+  rotate: true
+  xy: 704, 341
+  size: 79, 107
+  orig: 79, 107
+  offset: 0, 0
+  index: -1
+Rembert_B4/daizi
+  rotate: false
+  xy: 337, 48
+  size: 21, 55
+  orig: 21, 55
+  offset: 0, 0
+  index: -1
+Rembert_B4/eyebrow
+  rotate: false
+  xy: 704, 327
+  size: 80, 12
+  orig: 80, 12
+  offset: 0, 0
+  index: -1
+Rembert_B4/eyehard
+  rotate: false
+  xy: 873, 338
+  size: 63, 12
+  orig: 63, 12
+  offset: 0, 0
+  index: -1
+Rembert_B4/eyehard01
+  rotate: false
+  xy: 634, 321
+  size: 63, 12
+  orig: 63, 12
+  offset: 0, 0
+  index: -1
+Rembert_B4/eyehard02
+  rotate: false
+  xy: 494, 132
+  size: 62, 10
+  orig: 62, 10
+  offset: 0, 0
+  index: -1
+Rembert_B4/eyehard03
+  rotate: false
+  xy: 699, 318
+  size: 63, 7
+  orig: 63, 7
+  offset: 0, 0
+  index: -1
+Rembert_B4/eyesffuer
+  rotate: false
+  xy: 139, 114
+  size: 78, 29
+  orig: 78, 29
+  offset: 0, 0
+  index: -1
+Rembert_B4/eyeyun
+  rotate: false
+  xy: 548, 212
+  size: 78, 27
+  orig: 78, 27
+  offset: 0, 0
+  index: -1
+Rembert_B4/hair1
+  rotate: true
+  xy: 219, 110
+  size: 33, 76
+  orig: 33, 76
+  offset: 0, 0
+  index: -1
+Rembert_B4/hair2
+  rotate: true
+  xy: 421, 195
+  size: 117, 68
+  orig: 117, 68
+  offset: 0, 0
+  index: -1
+Rembert_B4/hair3
+  rotate: false
+  xy: 370, 101
+  size: 47, 46
+  orig: 47, 46
+  offset: 0, 0
+  index: -1
+Rembert_B4/handinner
+  rotate: false
+  xy: 988, 472
+  size: 34, 38
+  orig: 34, 38
+  offset: 0, 0
+  index: -1
+Rembert_B4/handout
+  rotate: false
+  xy: 190, 2
+  size: 33, 34
+  orig: 33, 34
+  offset: 0, 0
+  index: -1
+Rembert_B4/handout2
+  rotate: false
+  xy: 633, 281
+  size: 37, 38
+  orig: 37, 38
+  offset: 0, 0
+  index: -1
+Rembert_B4/head
+  rotate: false
+  xy: 139, 145
+  size: 148, 167
+  orig: 148, 167
+  offset: 0, 0
+  index: -1
+Rembert_B4/jianjiainner
+  rotate: false
+  xy: 494, 144
+  size: 48, 67
+  orig: 48, 67
+  offset: 0, 0
+  index: -1
+Rembert_B4/jianjiainner1
+  rotate: true
+  xy: 274, 47
+  size: 56, 61
+  orig: 56, 61
+  offset: 0, 0
+  index: -1
+Rembert_B4/jianjiainner2
+  rotate: true
+  xy: 533, 424
+  size: 86, 170
+  orig: 86, 170
+  offset: 0, 0
+  index: -1
+Rembert_B4/jianjiaout1
+  rotate: false
+  xy: 2, 116
+  size: 135, 196
+  orig: 135, 196
+  offset: 0, 0
+  index: -1
+Rembert_B4/jianjiaout2
+  rotate: false
+  xy: 218, 43
+  size: 54, 65
+  orig: 54, 65
+  offset: 0, 0
+  index: -1
+Rembert_B4/jianjiaout3
+  rotate: false
+  xy: 289, 149
+  size: 130, 163
+  orig: 130, 163
+  offset: 0, 0
+  index: -1
+Rembert_B4/leginnerdown
+  rotate: false
+  xy: 607, 149
+  size: 40, 61
+  orig: 40, 61
+  offset: 0, 0
+  index: -1
+Rembert_B4/leginnerup
+  rotate: true
+  xy: 419, 89
+  size: 44, 70
+  orig: 44, 70
+  offset: 0, 0
+  index: -1
+Rembert_B4/legoutdown
+  rotate: true
+  xy: 414, 43
+  size: 44, 59
+  orig: 44, 59
+  offset: 0, 0
+  index: -1
+Rembert_B4/legoutup
+  rotate: true
+  xy: 297, 105
+  size: 42, 71
+  orig: 42, 71
+  offset: 0, 0
+  index: -1
+Rembert_B4/mao1
+  rotate: false
+  xy: 491, 213
+  size: 55, 100
+  orig: 55, 100
+  offset: 0, 0
+  index: -1
+Rembert_B4/mao2
+  rotate: false
+  xy: 2, 4
+  size: 119, 110
+  orig: 119, 110
+  offset: 0, 0
+  index: -1
+Rembert_B4/mao3
+  rotate: false
+  xy: 634, 335
+  size: 68, 87
+  orig: 68, 87
+  offset: 0, 0
+  index: -1
+Rembert_B4/mao4
+  rotate: false
+  xy: 534, 325
+  size: 98, 97
+  orig: 98, 97
+  offset: 0, 0
+  index: -1
+Rembert_B4/mao5
+  rotate: false
+  xy: 123, 43
+  size: 66, 69
+  orig: 66, 69
+  offset: 0, 0
+  index: -1
+Rembert_B4/mao6
+  rotate: false
+  xy: 813, 339
+  size: 58, 81
+  orig: 58, 81
+  offset: 0, 0
+  index: -1
+Rembert_B4/mouth01
+  rotate: true
+  xy: 324, 12
+  size: 33, 6
+  orig: 33, 6
+  offset: 0, 0
+  index: -1
+Rembert_B4/mouth02
+  rotate: true
+  xy: 475, 59
+  size: 28, 11
+  orig: 28, 11
+  offset: 0, 0
+  index: -1
+Rembert_B4/mouth03
+  rotate: true
+  xy: 988, 440
+  size: 30, 6
+  orig: 30, 6
+  offset: 0, 0
+  index: -1
+Rembert_B4/weapon
+  rotate: false
+  xy: 2, 405
+  size: 529, 105
+  orig: 529, 105
+  offset: 0, 0
+  index: -1
+Rembert_B4/xiabai1
+  rotate: false
+  xy: 548, 241
+  size: 83, 82
+  orig: 83, 82
+  offset: 0, 0
+  index: -1
+Rembert_B4/xiabai2
+  rotate: false
+  xy: 873, 352
+  size: 63, 86
+  orig: 63, 86
+  offset: 0, 0
+  index: -1
+Rembert_B4/yaodai
+  rotate: true
+  xy: 484, 315
+  size: 88, 48
+  orig: 88, 48
+  offset: 0, 0
+  index: -1
+Rembert_B4/yaojia1
+  rotate: true
+  xy: 123, 3
+  size: 38, 65
+  orig: 38, 65
+  offset: 0, 0
+  index: -1
+Rembert_B4/yaojia2
+  rotate: true
+  xy: 938, 334
+  size: 30, 46
+  orig: 30, 46
+  offset: 0, 0
+  index: -1
